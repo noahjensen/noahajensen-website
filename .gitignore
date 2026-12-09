@@ -65,12 +65,9 @@ $RECYCLE.BIN/
 *.msm
 *.msp
 
-<<<<<<< HEAD:~:.gitignore
 # Windows shortcuts
 *.lnk
-=======
 # Application specific files
 venv
 node_modules
 .sass-cache
->>>>>>> 2fa7a6c7e397149b0c140621cb89ce81e11a20c8:.gitignore

@@ -1,0 +1,5 @@
+The typefaces in this folder are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+
+- Big Shoulders Display, by Patric King
+- Schibsted Grotesk, by Bakken & Baeck
+- Six Caps, by Vernon Adams
